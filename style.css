@@ -1,0 +1,42 @@
+@font-face {
+    font-family: cartoonFont;
+    src: url(CARTOONIC\ preview.otf);
+}
+@font-face {
+    font-family: bodyText;
+    src: url(Rain\ Cartoon.otf);
+}
+
+h1{ text-align: center;
+    font-family: cartoonFont;
+    text-decoration: underline;
+}
+
+body{
+    background-color: #ff9dd3
+}
+
+h2{
+    font-family: bodyText;
+    display: inline;
+    align-items: center;
+    gap: 20px;
+}
+
+.tiger{
+    display: flex;
+    align-items:center;
+    gap: 30px;
+}
+
+.coaster{
+    display: flex;
+    align-items:center;
+    gap: 30px;
+}
+
+.both{
+    display: flex;
+    align-items:center;
+    gap: 30px;
+}
